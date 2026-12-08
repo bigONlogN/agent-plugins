@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "chrome-devtools-login": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--autoConnect", "--no-usage-statistics"]
+    },
+    "cua-driver": {
+      "command": "sh",
+      "args": ["-c", "exec \"$(command -v cua-driver || echo \"$HOME/.local/bin/cua-driver\")\" mcp"]
+    }
+  }
+}
